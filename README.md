@@ -88,7 +88,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Continue Dev Agentic Access](https://apis.io/agentic-access/continue-dev/continue-dev-agentic-access/)
+- [Continue Agentic Access](https://apis.io/agentic-access/continue-dev/continue-dev-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -102,7 +102,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Continue Dev Assistant Structure](https://apis.io/json-structure/continue-dev/continue-dev-assistant-structure/)
+- [Continue Assistant Structure](https://apis.io/json-structure/continue-dev/continue-dev-assistant-structure/)
 
 #### JSON-LD (1)
 
@@ -120,8 +120,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Continue Dev Free Trial Status Example](https://apis.io/examples/continue-dev/continue-dev-free-trial-status-example/)
-- [Continue Dev List Organizations Example](https://apis.io/examples/continue-dev/continue-dev-list-organizations-example/)
+- [Continue Free Trial Status Example](https://apis.io/examples/continue-dev/continue-dev-free-trial-status-example/)
+- [Continue List Organizations Example](https://apis.io/examples/continue-dev/continue-dev-list-organizations-example/)
 
 #### Collections (3)
 
@@ -142,26 +142,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Continue Dev Authentication](https://apis.io/security/continue-dev/continue-dev-authentication/)
-- [Continue Dev Domain Security](https://apis.io/security/continue-dev/continue-dev-domain-security/)
+- [Continue Authentication](https://apis.io/security/continue-dev/continue-dev-authentication/)
+- [Continue Domain Security](https://apis.io/security/continue-dev/continue-dev-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Continue Dev Plans Pricing](https://apis.io/plans/continue-dev/continue-dev-plans-pricing/)
+- [Continue Plans Pricing](https://apis.io/plans/continue-dev/continue-dev-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Continue Dev Rate Limits](https://apis.io/rate-limits/continue-dev/continue-dev-rate-limits/)
+- [Continue Rate Limits](https://apis.io/rate-limits/continue-dev/continue-dev-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Continue Dev Finops](https://apis.io/finops/continue-dev/continue-dev-finops/)
+- [Continue Finops](https://apis.io/finops/continue-dev/continue-dev-finops/)
 
 ## Where to find this API
 
@@ -170,24 +170,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.continue.dev/)
 - [Documentation](https://docs.continue.dev/)
 - [Getting started](https://docs.continue.dev/)
-- [Pricing](https://www.continue.dev/pricing)
+- [API reference](https://docs.continue.dev/reference)
 - [Blog](https://blog.continue.dev/)
 - [GitHub](https://github.com/continuedev)
 
 ## API Evangelist rating
 
-**Kin Score 45.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 60.0 |
+| Contract quality | 65.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 63.1 |
-| Access clarity | 21.1 |
+| Access clarity | 23.4 |
 
-**Agent readiness 23.7** — agent-aware
+**Agent readiness 23.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -212,6 +212,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
 
